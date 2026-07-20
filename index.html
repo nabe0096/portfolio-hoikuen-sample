@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>にじいろ保育園｜毎日が、わくわく。えがおいっぱいの保育園</title>
+<meta name="description" content="にじいろ保育園は、子どもたちの「やってみたい！」を大切にする認可保育園です。園の一日・年間行事・入園案内・見学予約はこちらから。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ヘッダー -->
+<header class="header" id="header">
+  <div class="header-inner">
+    <a href="#top" class="logo">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="44" height="44">
+          <path d="M6 34 A18 18 0 0 1 42 34" fill="none" stroke="#ff8a80" stroke-width="4" stroke-linecap="round"/>
+          <path d="M11 34 A13 13 0 0 1 37 34" fill="none" stroke="#ffd54f" stroke-width="4" stroke-linecap="round"/>
+          <path d="M16 34 A8 8 0 0 1 32 34" fill="none" stroke="#4fc3f7" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="24" cy="40" r="4" fill="#aed581"/>
+        </svg>
+      </span>
+      <span class="logo-text">
+        <span class="logo-sub">社会福祉法人 サンプル会</span>
+        <span class="logo-main">にじいろ<em>保育園</em></span>
+      </span>
+    </a>
+    <nav class="gnav" id="gnav">
+      <ul>
+        <li><a href="#about"><span class="nav-icon">🌈</span>園について</a></li>
+        <li><a href="#day"><span class="nav-icon">☀️</span>園の一日</a></li>
+        <li><a href="#events"><span class="nav-icon">🎪</span>年間行事</a></li>
+        <li><a href="#rooms"><span class="nav-icon">🏠</span>園内紹介</a></li>
+        <li><a href="#class"><span class="nav-icon">🐣</span>クラス紹介</a></li>
+        <li><a href="#lunch"><span class="nav-icon">🍙</span>給食</a></li>
+        <li><a href="#entry"><span class="nav-icon">📋</span>入園案内</a></li>
+        <li class="nav-cta"><a href="#contact">見学の<br class="sp-only">お申込み</a></li>
+      </ul>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="メニューを開く" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ヒーロー -->
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <span class="cloud cloud-1"></span>
+      <span class="cloud cloud-2"></span>
+      <span class="cloud cloud-3"></span>
+      <span class="sun"></span>
+    </div>
+    <div class="hero-inner">
+      <div class="hero-text">
+        <p class="hero-catch">
+          <span class="line line-1">毎日が、<strong>わくわく。</strong></span>
+          <span class="line line-2">えがお<strong>いっぱい</strong>の</span>
+          <span class="line line-3">保育園です<span class="hero-mark">🌱</span></span>
+        </p>
+        <p class="hero-lead">
+          子どもたちの「やってみたい！」を大切に。<br>
+          あそびの中から、生きる力を育てます。
+        </p>
+        <div class="hero-btns">
+          <a href="#contact" class="btn btn-main">🏫 見学のお申込みはこちら</a>
+          <a href="#entry" class="btn btn-sub">📋 入園のご案内</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <!-- ※写真枠：園庭で元気に遊ぶ子どもたちの写真（メインビジュアル・横長） -->
+        <div class="photo-frame photo-hero">
+          <img class="photo-img" src="images/hero-playground.jpg" alt="園庭で元気に遊ぶ子どもたち">
+        </div>
+        <span class="hero-badge badge-1">認可<br>保育園</span>
+        <span class="hero-badge badge-2">0〜5歳児</span>
+      </div>
+    </div>
+    <div class="wave-divider" aria-hidden="true">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,30 C120,60 240,0 360,20 C480,40 600,60 720,40 C840,20 960,0 1080,20 C1200,40 1320,60 1440,30 L1440,60 L0,60 Z" fill="#fffaf2"/></svg>
+    </div>
+  </section>
+
+  <!-- お知らせ -->
+  <section class="news section" id="news">
+    <div class="container">
+      <h2 class="sec-title"><span class="sec-icon">📢</span>お知らせ<span class="sec-en">News</span></h2>
+      <ul class="news-list">
+        <li>
+          <time datetime="2026-07-01">2026.07.01</time>
+          <span class="news-tag tag-event">行事</span>
+          <a href="#">夏まつりを開催します！保護者の皆さまもぜひご参加ください🍉</a>
+        </li>
+        <li>
+          <time datetime="2026-06-15">2026.06.15</time>
+          <span class="news-tag tag-info">お知らせ</span>
+          <a href="#">来年度の入園説明会の日程を公開しました</a>
+        </li>
+        <li>
+          <time datetime="2026-06-01">2026.06.01</time>
+          <span class="news-tag tag-blog">園だより</span>
+          <a href="#">6月の園だより・給食だよりを掲載しました</a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 園について（ごあいさつ・理念・方針） -->
+  <section class="about section" id="about">
+    <div class="container">
+      <h2 class="sec-title"><span class="sec-icon">🌈</span>にじいろ保育園について<span class="sec-en">About</span></h2>
+
+      <div class="about-greeting">
+        <div class="greeting-photo">
+          <!-- ※写真枠：園長先生の笑顔の写真（正方形〜縦長） -->
+          <div class="photo-frame photo-square">
+            <img class="photo-img" src="images/director-greeting.jpg" alt="やさしい笑顔の園長先生">
+          </div>
+        </div>
+        <div class="greeting-text">
+          <h3 class="mini-title">園長先生からのごあいさつ</h3>
+          <p>にじいろ保育園のホームページをご覧いただき、ありがとうございます。</p>
+          <p>子どもたちは毎日、たくさんの「はじめて」に出会います。はじめて逆上がりができた日。はじめてお友だちに「ありがとう」と言えた日。私たちはそのひとつひとつの瞬間に立ち会える、世界でいちばん幸せな仕事をしています。</p>
+          <p>おうちの方と一緒に、お子さまの成長をゆっくり、あたたかく見守っていきたいと思っています。ぜひ一度、園に遊びにいらしてください。</p>
+          <p class="greeting-name">園長　<strong>虹野 はな子</strong></p>
+        </div>
+      </div>
+
+      <div class="philosophy">
+        <h3 class="mini-title center">保育理念</h3>
+        <p class="philosophy-catch">「じぶんで かんがえ、じぶんで えらべる子に」</p>
+        <p class="philosophy-lead">国の保育所保育指針に基づき、一人ひとりの個性と発達に寄り添った保育を行います。</p>
+        <div class="policy-cards">
+          <div class="policy-card card-pink">
+            <span class="policy-icon">💪</span>
+            <h4>げんきな体</h4>
+            <p>外あそび・リズム運動・薄着の習慣で、風邪に負けない丈夫な体をつくります。</p>
+          </div>
+          <div class="policy-card card-yellow">
+            <span class="policy-icon">💡</span>
+            <h4>かんがえる力</h4>
+            <p>「なんで？」「どうして？」を大切に。あそびの中の発見から学びが生まれます。</p>
+          </div>
+          <div class="policy-card card-green">
+            <span class="policy-icon">💕</span>
+            <h4>おもいやりの心</h4>
+            <p>異年齢保育を通して、ゆずりあい・助け合いの気持ちを自然に育みます。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="overview">
+        <h3 class="mini-title center">園の概要</h3>
+        <table class="overview-table">
+          <tr><th>名称</th><td>にじいろ保育園（認可保育園）</td></tr>
+          <tr><th>運営</th><td>社会福祉法人 サンプル会</td></tr>
+          <tr><th>所在地</th><td>〒000-0000 宮崎県○○市○○町1-2-3</td></tr>
+          <tr><th>電話番号</th><td>000-000-0000</td></tr>
+          <tr><th>対象年齢</th><td>生後57日〜就学前（0〜5歳児）</td></tr>
+          <tr><th>定員</th><td>90名</td></tr>
+          <tr><th>開園時間</th><td>7:00〜19:00（延長保育 18:00〜19:00）</td></tr>
+          <tr><th>休園日</th><td>日曜・祝日・年末年始（12/29〜1/3）</td></tr>
+          <tr><th>職員</th><td>園長・保育士・看護師・栄養士・調理員 ほか</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 園の一日 -->
+  <section class="day section section-bg" id="day">
+    <div class="container">
+      <h2 class="sec-title"><span class="sec-icon">☀️</span>園の一日<span class="sec-en">Daily Schedule</span></h2>
+      <p class="sec-lead">あそんで、たべて、ねむって。<br class="sp-only">子どもたちの一日はもりだくさん！</p>
+
+      <div class="day-tabs">
+        <button class="day-tab is-active" data-target="day-baby">🍼 0〜2歳児</button>
+        <button class="day-tab" data-target="day-kids">🎒 3〜5歳児</button>
+      </div>
+
+      <div class="day-timeline is-active" id="day-baby">
+        <div class="tl-item"><span class="tl-time">7:00</span><div class="tl-body"><h4>順次登園・視診</h4><p>おうちの方から体調をお伺いします</p></div></div>
+        <div class="tl-item"><span class="tl-time">9:00</span><div class="tl-body"><h4>おやつ・あそび</h4><p>午前のおやつのあと、お部屋や園庭でのびのび</p></div></div>
+        <div class="tl-item"><span class="tl-time">11:00</span><div class="tl-body"><h4>給食</h4><p>月齢に合わせた離乳食・幼児食を用意します</p></div></div>
+        <div class="tl-item"><span class="tl-time">12:30</span><div class="tl-body"><h4>おひるね</h4><p>睡眠チェックを行いながら安全に見守ります</p></div></div>
+        <div class="tl-item"><span class="tl-time">15:00</span><div class="tl-body"><h4>おやつ</h4><p>手作りおやつでにっこり</p></div></div>
+        <div class="tl-item"><span class="tl-time">16:00</span><div class="tl-body"><h4>順次降園</h4><p>一日の様子を連絡帳とお口でお伝えします</p></div></div>
+        <div class="tl-item"><span class="tl-time">19:00</span><div class="tl-body"><h4>延長保育終了</h4><p>最後のひとりまで、あたたかく</p></div></div>
+      </div>
+
+      <div class="day-timeline" id="day-kids">
+        <div class="tl-item"><span class="tl-time">7:00</span><div class="tl-body"><h4>順次登園・自由あそび</h4><p>「おはよう！」元気なあいさつから一日スタート</p></div></div>
+        <div class="tl-item"><span class="tl-time">9:30</span><div class="tl-body"><h4>朝の会・設定保育</h4><p>製作・音楽・運動あそび・英語あそびなど</p></div></div>
+        <div class="tl-item"><span class="tl-time">11:30</span><div class="tl-body"><h4>給食</h4><p>みんなで「いただきます！」</p></div></div>
+        <div class="tl-item"><span class="tl-time">13:00</span><div class="tl-body"><h4>おひるね（5歳児は活動）</h4><p>年長さんは就学に向けて午睡なしの日も</p></div></div>
+        <div class="tl-item"><span class="tl-time">15:00</span><div class="tl-body"><h4>おやつ・帰りの会</h4><p>今日の楽しかったことを発表します</p></div></div>
+        <div class="tl-item"><span class="tl-time">16:00</span><div class="tl-body"><h4>順次降園・自由あそび</h4><p>お迎えまで好きなあそびを楽しみます</p></div></div>
+        <div class="tl-item"><span class="tl-time">19:00</span><div class="tl-body"><h4>延長保育終了</h4><p>補食を食べてお迎えを待ちます</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 年間行事 -->
+  <section class="events section" id="events">
+    <div class="container">
+      <h2 class="sec-title"><span class="sec-icon">🎪</span>年間行事<span class="sec-en">Yearly Events</span></h2>
+      <p class="sec-lead">季節を感じる行事がいっぱい！<br class="sp-only">ご家族で楽しめる行事もあります。</p>
+
+      <div class="season-grid">
+        <div class="season-card season-spring">
+          <h3><span class="season-icon">🌸</span>はる<span class="season-months">4月〜6月</span></h3>
+          <ul>
+            <li><b>4月</b> 入園式・進級式／こいのぼり製作</li>
+            <li><b>5月</b> 親子遠足／内科健診</li>
+            <li><b>6月</b> 保育参観／歯科健診／時の記念日</li>
+          </ul>
+          <!-- ※写真枠：春の行事写真（入園式や親子遠足など） -->
+          <div class="photo-frame photo-wide">
+            <img class="photo-img" src="images/event-spring.jpg" alt="春の入園式の様子">
+          </div>
+        </div>
+        <div class="season-card season-summer">
+          <h3><span class="season-icon">🍉</span>なつ<span class="season-months">7月〜9月</span></h3>
+          <ul>
+            <li><b>7月</b> 七夕まつり／プール開き</li>
+            <li><b>8月</b> 夏まつり／すいか割り</li>
+            <li><b>9月</b> お月見会／引き渡し訓練</li>
+          </ul>
+          <!-- ※写真枠：夏の行事写真（プールや夏まつりなど） -->
+          <div class="photo-frame photo-wide">
+            <img class="photo-img" src="images/event-summer.jpg" alt="夏のプールあそびの様子">
+          </div>
+        </div>
+        <div class="season-card season-autumn">
+          <h3><span class="season-icon">🍁</span>あき<span class="season-months">10月〜12月</span></h3>
+          <ul>
+            <li><b>10月</b> 運動会／いもほり遠足</li>
+            <li><b>11月</b> 発表会練習／七五三お祝い</li>
+            <li><b>12月</b> 生活発表会／クリスマス会／もちつき</li>
+          </ul>
+          <!-- ※写真枠：秋の行事写真（運動会やいもほりなど） -->
+          <div class="photo-frame photo-wide">
+            <img class="photo-img" src="images/event-autumn.jpg" alt="秋の運動会の様子">
+          </div>
+        </div>
+        <div class="season-card season-winter">
+          <h3><span class="season-icon">⛄</span>ふゆ<span class="season-months">1月〜3月</span></h3>
+          <ul>
+            <li><b>1月</b> お正月あそび／マラソン大会</li>
+            <li><b>2月</b> 豆まき会／お店やさんごっこ</li>
+            <li><b>3月</b> ひなまつり会／お別れ遠足／卒園式</li>
+          </ul>
+          <!-- ※写真枠：冬の行事写真（豆まきや卒園式など） -->
+          <div class="photo-frame photo-wide">
+            <img class="photo-img" src="images/event-winter.jpg" alt="冬の豆まき会の様子">
+          </div>
+        </div>
+      </div>
+      <p class="note-text">※ 毎月：お誕生会・身体測定・避難訓練を行っています。</p>
+    </div>
+  </section>
+
+  <!-- 園内紹介 -->
+  <section class="rooms section section-bg" id="rooms">
+    <div class="container">
+      <h2 class="sec-title"><span class="sec-icon">🏠</span>園内紹介<span class="sec-en">Facilities</span></h2>
+      <p class="sec-lead">陽当たりたっぷり、あそび心たっぷり。<br class="sp-only">子どもがのびのび過ごせる園舎です。</p>
+
+      <div class="rooms-grid">
+        <figure class="room-item">
+          <!-- ※写真枠：園庭全体の写真 -->
+          <div class="photo-frame photo-room">
+            <img class="photo-img" src="images/facility-playground.jpg" alt="遊具と砂場のある広い園庭">
+          </div>
+          <figcaption><b>🌳 園庭</b><span>大型遊具と砂場のある広い園庭。夏はプールも登場します。</span></figcaption>
+        </figure>
+        <figure class="room-item">
+          <!-- ※写真枠：0〜1歳児の保育室 -->
+          <div class="photo-frame photo-room">
+            <img class="photo-img" src="images/facility-infant-room.jpg" alt="床マットと低い棚のある乳児室">
+          </div>
+          <figcaption><b>🍼 乳児室</b><span>はいはいでも安心の床材。ほふく室・沐浴室を完備しています。</span></figcaption>
+        </figure>
+        <figure class="room-item">
+          <!-- ※写真枠：3〜5歳児の保育室 -->
+          <div class="photo-frame photo-room">
+            <img class="photo-img" src="images/facility-classroom.jpg" alt="子どもの作品が飾られた保育室">
+          </div>
+          <figcaption><b>🖍️ 保育室</b><span>明るい陽ざしの入る保育室。子どもたちの作品でいっぱいです。</span></figcaption>
+        </figure>
+        <figure class="room-item">
+          <!-- ※写真枠：ホール・遊戯室 -->
+          <div class="photo-frame photo-room">
+            <img class="photo-img" src="images/facility-hall.jpg" alt="運動あそびができる広いホール">
+          </div>
+          <figcaption><b>🎵 ホール</b><span>雨の日も体を動かせる広いホール。発表会もここで行います。</span></figcaption>
+        </figure>
+        <figure class="room-item">
+          <!-- ※写真枠：給食室 -->
+          <div class="photo-frame photo-room">
+            <img class="photo-img" src="images/facility-kitchen.jpg" alt="調理の様子が見える給食室">
+          </div>
+          <figcaption><b>🍳 給食室</b><span>ガラス越しに調理の様子が見えて、食育にもつながります。</span></figcaption>
+        </figure>
+        <figure class="room-item">
+          <!-- ※写真枠：絵本コーナー -->
+          <div class="photo-frame photo-room">
+            <img class="photo-img" src="images/facility-books.jpg" alt="本棚と読み聞かせのある絵本コーナー">
+          </div>
+          <figcaption><b>📚 絵本コーナー</b><span>約1,000冊の絵本。貸し出しもできます。</span></figcaption>
+        </figure>
+      </div>
+
+      <div class="safety-box">
+        <h3 class="mini-title center">🛡️ 安心・安全への取り組み</h3>
+        <ul class="safety-list">
+          <li><span>🔒</span>オートロック・防犯カメラ設置</li>
+          <li><span>🚨</span>毎月の避難訓練・年2回の引き渡し訓練</li>
+          <li><span>😴</span>午睡時の呼吸チェック（0歳児は5分ごと）</li>
+          <li><span>🏥</span>看護師常駐・嘱託医との連携</li>
+          <li><span>🧼</span>アレルギー対応（完全除去食・専用トレー）</li>
+          <li><span>📱</span>連絡アプリで登降園・写真・お知らせを配信</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- クラス紹介 -->
+  <section class="class section" id="class">
+    <div class="container">
+      <h2 class="sec-title"><span class="sec-icon">🐣</span>クラス紹介<span class="sec-en">Classes</span></h2>
+      <div class="class-grid">
+        <div class="class-card cc-red"><span class="class-age">0歳児</span><h3>🍓 いちご組</h3><p>定員6名<br>ひとりひとりの生活リズムを大切に</p></div>
+        <div class="class-card cc-orange"><span class="class-age">1歳児</span><h3>🍊 みかん組</h3><p>定員12名<br>「じぶんで！」の気持ちを応援</p></div>
+        <div class="class-card cc-yellow"><span class="class-age">2歳児</span><h3>🍌 ばなな組</h3><p>定員15名<br>おともだちとのあそびが広がる時期</p></div>
+        <div class="class-card cc-green"><span class="class-age">3歳児</span><h3>🍈 めろん組</h3><p>定員18名<br>集団あそびのルールを楽しく学ぶ</p></div>
+        <div class="class-card cc-blue"><span class="class-age">4歳児</span><h3>🫐 ぶるーべりー組</h3><p>定員19名<br>挑戦する気持ちがぐんぐん育つ</p></div>
+        <div class="class-card cc-purple"><span class="class-age">5歳児</span><h3>🍇 ぶどう組</h3><p>定員20名<br>就学に向けて自信と意欲を育てる</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 給食・食育 -->
+  <section class="lunch section section-bg" id="lunch">
+    <div class="container">
+      <h2 class="sec-title"><span class="sec-icon">🍙</span>給食・食育<span class="sec-en">Lunch</span></h2>
+      <div class="lunch-wrap">
+        <div class="lunch-photo">
+          <!-- ※写真枠：実際の給食の写真（トレーに載った状態） -->
+          <div class="photo-frame photo-square">
+            <img class="photo-img" src="images/lunch-tray.jpg" alt="彩りのよい給食トレー">
+          </div>
+        </div>
+        <div class="lunch-text">
+          <h3 class="mini-title">園内の給食室で毎日手作り</h3>
+          <ul class="check-list">
+            <li>栄養士が旬の食材で献立を作成</li>
+            <li>だしから取る薄味調理で、素材の味を大切に</li>
+            <li>離乳食は月齢・発達に合わせて個別対応</li>
+            <li>食物アレルギーは医師の指示書に基づき除去食対応</li>
+            <li>野菜の栽培・クッキング保育などの食育活動</li>
+            <li>毎月「給食だより」で人気レシピをご紹介</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 入園案内 -->
+  <section class="entry section" id="entry">
+    <div class="container">
+      <h2 class="sec-title"><span class="sec-icon">📋</span>入園のご案内<span class="sec-en">Admission</span></h2>
+
+      <div class="entry-flow">
+        <h3 class="mini-title center">入園までの流れ</h3>
+        <ol class="flow-list">
+          <li><span class="flow-num">1</span><b>見学予約</b><p>お電話またはフォームからお気軽に</p></li>
+          <li><span class="flow-num">2</span><b>園見学</b><p>園の雰囲気を実際にご覧ください</p></li>
+          <li><span class="flow-num">3</span><b>入園申込</b><p>お住まいの市区町村へ申請します</p></li>
+          <li><span class="flow-num">4</span><b>面談・健康診断</b><p>お子さまの様子をお聞かせください</p></li>
+          <li><span class="flow-num">5</span><b>入園</b><p>ならし保育からゆっくりスタート</p></li>
+        </ol>
+      </div>
+
+      <div class="entry-info">
+        <h3 class="mini-title center">保育時間・保育料</h3>
+        <table class="entry-table">
+          <tr><th>保育標準時間</th><td>7:00〜18:00（11時間）</td></tr>
+          <tr><th>保育短時間</th><td>8:30〜16:30（8時間）</td></tr>
+          <tr><th>延長保育</th><td>18:00〜19:00（月極 2,000円／スポット 1回300円）</td></tr>
+          <tr><th>保育料</th><td>市区町村の定める基準によります（3〜5歳児は無償化の対象です）</td></tr>
+          <tr><th>その他の費用</th><td>主食費・副食費・帽子代など（詳細は見学時にご案内します）</td></tr>
+        </table>
+        <p class="note-text">※ 金額・時間はサンプル表記です。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- よくある質問 -->
+  <section class="faq section section-bg" id="faq">
+    <div class="container">
+      <h2 class="sec-title"><span class="sec-icon">❓</span>よくある質問<span class="sec-en">FAQ</span></h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>おむつは布ですか？紙ですか？</summary>
+          <p>紙おむつを使用しています。使用済みおむつは園で処分しますので、お持ち帰りは不要です。</p>
+        </details>
+        <details class="faq-item">
+          <summary>熱が出たときはどうなりますか？</summary>
+          <p>37.5℃以上の発熱や体調の変化があった場合は、保護者の方にご連絡し、お迎えをお願いしています。看護師が常駐していますのでご安心ください。</p>
+        </details>
+        <details class="faq-item">
+          <summary>ならし保育はどのくらいの期間ですか？</summary>
+          <p>お子さまの様子に合わせて、1〜2週間を目安に少しずつ時間を延ばしていきます。お仕事の状況に応じてご相談も可能です。</p>
+        </details>
+        <details class="faq-item">
+          <summary>駐車場はありますか？</summary>
+          <p>送迎用の駐車場を10台分ご用意しています。行事の際は近隣の臨時駐車場をご案内します。</p>
+        </details>
+        <details class="faq-item">
+          <summary>見学はいつでもできますか？</summary>
+          <p>平日10:00〜16:00の間で随時受け付けています。お子さまと一緒にぜひお越しください。事前にお電話またはフォームからご予約をお願いします。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Instagram -->
+  <section class="insta section" id="instagram">
+    <div class="insta-bg" aria-hidden="true">
+      <img src="images/hero-playground.jpg" alt="" loading="lazy">
+    </div>
+    <div class="insta-front">
+      <div class="container">
+        <h2 class="sec-title light"><span class="sec-icon">📸</span>インスタグラム<span class="sec-en">Instagram</span></h2>
+        <p class="insta-lead">園の日常のかわいい瞬間を、ほぼ毎日お届けしています🌈</p>
+      </div>
+      <div class="insta-carousel" id="instaCarousel" aria-label="Instagram投稿">
+        <div class="insta-track" id="instaTrack">
+          <a class="insta-item" href="https://www.instagram.com/" target="_blank" rel="noopener"><img src="images/insta/insta-01.svg" alt="今日の給食はおにぎりでした" loading="lazy" width="400" height="400"></a>
+          <a class="insta-item" href="https://www.instagram.com/" target="_blank" rel="noopener"><img src="images/insta/insta-02.svg" alt="クレヨンで虹のおえかき" loading="lazy" width="400" height="400"></a>
+          <a class="insta-item" href="https://www.instagram.com/" target="_blank" rel="noopener"><img src="images/insta/insta-03.svg" alt="園庭のすべり台で外あそび" loading="lazy" width="400" height="400"></a>
+          <a class="insta-item" href="https://www.instagram.com/" target="_blank" rel="noopener"><img src="images/insta/insta-04.svg" alt="みんなで育てたひまわりに水やり" loading="lazy" width="400" height="400"></a>
+          <a class="insta-item" href="https://www.instagram.com/" target="_blank" rel="noopener"><img src="images/insta/insta-05.svg" alt="つみきあそびに夢中です" loading="lazy" width="400" height="400"></a>
+          <a class="insta-item" href="https://www.instagram.com/" target="_blank" rel="noopener"><img src="images/insta/insta-06.svg" alt="プールあそびのアヒルさん" loading="lazy" width="400" height="400"></a>
+          <a class="insta-item" href="https://www.instagram.com/" target="_blank" rel="noopener"><img src="images/insta/insta-07.svg" alt="7月生まれのお誕生会" loading="lazy" width="400" height="400"></a>
+          <a class="insta-item" href="https://www.instagram.com/" target="_blank" rel="noopener"><img src="images/insta/insta-08.svg" alt="お散歩でちょうちょに会いました" loading="lazy" width="400" height="400"></a>
+        </div>
+      </div>
+      <div class="insta-foot">
+        <a class="btn btn-insta" href="https://www.instagram.com/" target="_blank" rel="noopener">📷 OFFICIAL INSTAGRAM</a>
+        <p class="insta-note">フォローはこちらから 👉 @nijiiro_hoikuen（サンプル）</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- アクセス -->
+  <section class="access section" id="access">
+    <div class="container">
+      <h2 class="sec-title"><span class="sec-icon">🚗</span>アクセス<span class="sec-en">Access</span></h2>
+      <div class="access-wrap">
+        <div class="access-map">
+          <!-- ※ここにGoogleマップの埋め込みコードを入れる（クライアント確定後） -->
+          <div class="photo-frame photo-map">
+            <div class="photo-placeholder">
+              <span class="ph-icon">🗺️</span>
+              <span class="ph-text">Googleマップ</span>
+              <span class="ph-note">※園の住所確定後、Googleマップを埋め込みます</span>
+            </div>
+          </div>
+        </div>
+        <div class="access-info">
+          <table class="overview-table">
+            <tr><th>住所</th><td>〒000-0000<br>宮崎県○○市○○町1-2-3</td></tr>
+            <tr><th>電話</th><td><a href="tel:0000000000" class="tel-link">000-000-0000</a></td></tr>
+            <tr><th>電車</th><td>○○線「○○駅」より徒歩8分</td></tr>
+            <tr><th>お車</th><td>○○インターより10分／駐車場10台</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- お問い合わせ -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <h2 class="sec-title light"><span class="sec-icon">💌</span>見学のお申込み・お問い合わせ<span class="sec-en">Contact</span></h2>
+      <p class="contact-lead">「うちの子、集団生活は大丈夫かな…？」<br>そんなご相談だけでも大歓迎です。お気軽にどうぞ！</p>
+
+      <div class="contact-tel">
+        <p class="tel-label">お電話でのお問い合わせ</p>
+        <a href="tel:0000000000" class="tel-big">📞 000-000-0000</a>
+        <p class="tel-time">受付時間：平日 9:00〜17:00</p>
+      </div>
+
+      <form class="contact-form" onsubmit="return false;">
+        <div class="form-row">
+          <label for="f-name">保護者さまのお名前 <span class="req">必須</span></label>
+          <input type="text" id="f-name" placeholder="例）虹野 はな子">
+        </div>
+        <div class="form-row">
+          <label for="f-tel">お電話番号 <span class="req">必須</span></label>
+          <input type="tel" id="f-tel" placeholder="例）090-0000-0000">
+        </div>
+        <div class="form-row">
+          <label for="f-child">お子さまの年齢</label>
+          <select id="f-child">
+            <option>選択してください</option>
+            <option>妊娠中</option>
+            <option>0歳</option>
+            <option>1歳</option>
+            <option>2歳</option>
+            <option>3歳</option>
+            <option>4歳</option>
+            <option>5歳</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="f-type">お問い合わせ内容</label>
+          <select id="f-type">
+            <option>園見学を希望する</option>
+            <option>入園について相談したい</option>
+            <option>その他</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="f-msg">ご質問・ご希望日など</label>
+          <textarea id="f-msg" rows="5" placeholder="例）来週の午前中に見学を希望します。"></textarea>
+        </div>
+        <button type="submit" class="btn btn-main btn-form">この内容で送信する 🕊️</button>
+        <p class="note-text center">※ サンプルのため送信されません。</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- フッター -->
+<footer class="footer">
+  <div class="footer-rainbow" aria-hidden="true"></div>
+  <div class="container footer-inner">
+    <div class="footer-about">
+      <p class="footer-logo">🌈 にじいろ保育園</p>
+      <p>〒000-0000 宮崎県○○市○○町1-2-3<br>TEL 000-000-0000<br>開園時間 7:00〜19:00（日祝休）</p>
+    </div>
+    <nav class="footer-nav">
+      <a href="#about">園について</a>
+      <a href="#day">園の一日</a>
+      <a href="#events">年間行事</a>
+      <a href="#rooms">園内紹介</a>
+      <a href="#class">クラス紹介</a>
+      <a href="#lunch">給食・食育</a>
+      <a href="#entry">入園案内</a>
+      <a href="#faq">よくある質問</a>
+      <a href="#instagram">インスタグラム</a>
+      <a href="#access">アクセス</a>
+      <a href="#contact">お問い合わせ</a>
+    </nav>
+  </div>
+  <p class="copyright">© にじいろ保育園（サンプルサイト）</p>
+</footer>
+
+<!-- 追従ボタン -->
+<a href="#contact" class="fixed-cta sp-only">🏫 見学のお申込み</a>
+
+<script src="script.js"></script>
+</body>
+</html>

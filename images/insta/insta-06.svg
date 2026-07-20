@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#e1f5fe"/>
+  <!-- みず -->
+  <path d="M0 260 Q50 240 100 260 T200 260 T300 260 T400 260 V400 H0 Z" fill="#81d4fa"/>
+  <path d="M0 300 Q50 282 100 300 T200 300 T300 300 T400 300 V400 H0 Z" fill="#4fc3f7" opacity=".7"/>
+  <!-- あひる -->
+  <ellipse cx="200" cy="248" rx="66" ry="46" fill="#ffd54f"/>
+  <path d="M252 240 q26 -10 18 -34 q-24 2 -30 24 Z" fill="#ffd54f"/>
+  <circle cx="160" cy="196" r="38" fill="#ffd54f"/>
+  <path d="M124 196 l-26 8 26 10 Z" fill="#ff9800"/>
+  <circle cx="152" cy="188" r="6" fill="#5d4037"/>
+  <path d="M143 205 Q152 211 161 205" fill="none" stroke="#e6a817" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="140" cy="200" r="7" fill="#ffab91" opacity=".7"/>
+  <!-- はね -->
+  <path d="M190 240 q26 -12 40 6 q-18 16 -40 6 Z" fill="#ffca28"/>
+  <!-- しぶき -->
+  <g fill="#b3e5fc">
+    <path d="M90 220 q8 12 0 18 q-8 -6 0 -18 Z"/>
+    <path d="M300 210 q9 13 0 20 q-9 -7 0 -20 Z"/>
+    <path d="M330 250 q7 10 0 15 q-7 -5 0 -15 Z"/>
+  </g>
+  <!-- おひさま -->
+  <circle cx="70" cy="70" r="28" fill="#ffd54f"/>
+  <g stroke="#ffb74d" stroke-width="6" stroke-linecap="round">
+    <path d="M70 30 v-12"/><path d="M70 110 v12"/><path d="M30 70 h-12"/><path d="M110 70 h12"/>
+  </g>
+</svg>

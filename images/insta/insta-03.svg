@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#dff2fd"/>
+  <ellipse cx="200" cy="380" rx="240" ry="60" fill="#c5e1a5"/>
+  <!-- くも -->
+  <g fill="#ffffff">
+    <ellipse cx="90" cy="80" rx="46" ry="20"/><circle cx="72" cy="68" r="18"/><circle cx="102" cy="64" r="14"/>
+    <ellipse cx="330" cy="130" rx="38" ry="16"/><circle cx="318" cy="120" r="14"/><circle cx="342" cy="118" r="11"/>
+  </g>
+  <!-- おひさま -->
+  <circle cx="330" cy="60" r="26" fill="#ffd54f"/>
+  <!-- すべり台 -->
+  <path d="M130 150 L190 150 L290 320 L230 320 Z" fill="#ffb74d"/>
+  <path d="M130 150 L190 150 L190 172 L130 172 Z" fill="#ffa726"/>
+  <g stroke="#f06292" stroke-width="10" stroke-linecap="round">
+    <path d="M120 320 L140 160"/>
+    <path d="M85 320 L105 160"/>
+  </g>
+  <g stroke="#f8bbd0" stroke-width="7" stroke-linecap="round">
+    <path d="M112 290 h20"/><path d="M117 250 h20"/><path d="M122 210 h20"/>
+  </g>
+  <!-- はた -->
+  <path d="M160 150 V96" stroke="#5d4037" stroke-width="5" stroke-linecap="round"/>
+  <path d="M160 96 l38 12 -38 12 Z" fill="#ef5350"/>
+  <!-- ボール -->
+  <circle cx="330" cy="300" r="26" fill="#fff"/>
+  <path d="M304 300 a26 26 0 0 1 52 0" fill="#4fc3f7"/>
+  <circle cx="330" cy="300" r="26" fill="none" stroke="#b3e2f7" stroke-width="4"/>
+  <!-- ちょうちょ -->
+  <g transform="translate(70 200)">
+    <ellipse cx="-10" cy="0" rx="12" ry="9" fill="#f06292"/>
+    <ellipse cx="10" cy="0" rx="12" ry="9" fill="#ff8a80"/>
+    <rect x="-2.5" y="-8" width="5" height="16" rx="2.5" fill="#5d4037"/>
+  </g>
+</svg>

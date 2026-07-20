@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#f3e5f5"/>
+  <ellipse cx="200" cy="345" rx="180" ry="26" fill="#e1bee7" opacity=".6"/>
+  <!-- つみき -->
+  <g font-family="sans-serif" font-weight="bold" text-anchor="middle">
+    <rect x="95" y="255" width="90" height="80" rx="12" fill="#ff8a80"/>
+    <text x="140" y="308" font-size="40" fill="#fff">に</text>
+    <rect x="195" y="255" width="90" height="80" rx="12" fill="#4fc3f7"/>
+    <text x="240" y="308" font-size="40" fill="#fff">じ</text>
+    <g transform="rotate(-6 190 215)">
+      <rect x="145" y="165" width="90" height="80" rx="12" fill="#ffd54f"/>
+      <text x="190" y="218" font-size="40" fill="#fff">い</text>
+    </g>
+    <g transform="rotate(5 190 125)">
+      <rect x="145" y="78" width="90" height="80" rx="12" fill="#aed581"/>
+      <text x="190" y="131" font-size="40" fill="#fff">ろ</text>
+    </g>
+  </g>
+  <!-- ほし -->
+  <path d="M320 110 l10 22 24 3 -17 17 4 24 -21 -11 -21 11 4 -24 -17 -17 24 -3 Z" fill="#ffd54f"/>
+  <path d="M72 140 l6 13 14 2 -10 10 2 14 -12 -6 -12 6 2 -14 -10 -10 14 -2 Z" fill="#f8bbd0"/>
+  <circle cx="320" cy="250" r="9" fill="#ce93d8"/>
+  <circle cx="70" cy="260" r="7" fill="#90caf9"/>
+</svg>
